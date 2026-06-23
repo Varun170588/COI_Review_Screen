@@ -1,0 +1,21 @@
+# dependencies
+/node_modules
+
+# production build output
+/build
+
+# packaged artifacts (regenerable)
+*.zip
+
+# extracted source package (duplicate of project root)
+/coi-review-app-source/
+
+# local Claude Code settings (machine-specific)
+.claude/settings.local.json
+
+# OS / editor / logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-error.log*
